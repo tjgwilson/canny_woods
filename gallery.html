@@ -1,129 +1,379 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gallery | Canny Woods</title>
-    <meta
-      name="description"
-      content="A visual gallery of woodland scenes, species, and seasonal change at Canny Woods."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body data-page="gallery">
-    <div class="page-frame">
-      <header class="site-header">
-        <a class="brand" href="index.html">
-          <span class="brand-mark"></span>
-          <span class="brand-text"><strong>Canny Woods</strong><span>Woodland rewilding project</span></span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-        <nav class="site-nav" id="site-nav">
-          <a href="index.html">Home</a>
-          <a href="project.html">The Project</a>
-          <a href="history.html">About</a>
-          <a href="science.html">Science</a>
-          <a href="events.html">Events</a>
-          <a href="gallery.html">Gallery</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-      </header>
-
-      <main class="site-main">
-        <section
-          class="page-hero"
-          style="--hero-image: url('assets/images/gallery/dji-fly-20240707-144712-453-1720360503989-photo-optimized.jpg')"
-        >
-          <div class="page-hero-copy">
-            <p class="eyebrow">Gallery</p>
-            <h1>Gallery.</h1>
-            <p class="lead">
-              Photos from the woodland and the restoration work.
-            </p>
-          </div>
-          <div class="page-hero-panel" aria-label="Aerial view of Canny Woods"></div>
-        </section>
-
-        <section class="gallery-grid">
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/dji-fly-20240707-144712-453-1720360503989-photo-optimized.jpg" alt="Aerial view across Canny Woods and surrounding fields" />
-            <p class="meta-label">Canopy</p>
-            <h3>From above</h3>
-            <p>Aerial view of the woodland.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/dji-fly-20240707-145258-463-1720360517490-photo-optimized.jpg" alt="Aerial view looking down into dense green woodland" />
-            <p class="meta-label">Aerial</p>
-            <h3>Summer cover</h3>
-            <p>Tree cover and open patches.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/dji-fly-20230319-150158-57-1679250985861-photo-optimized-2.jpg" alt="Aerial view of woodland canopy in early season light" />
-            <p class="meta-label">Season</p>
-            <h3>Early season</h3>
-            <p>Canopy before full leaf cover.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/img-20240507-172448.jpg" alt="Sunlit woodland floor with trees and undergrowth" />
-            <p class="meta-label">Ground</p>
-            <h3>Woodland floor</h3>
-            <p>Ground-level view of the site.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/img-20250502-121506.jpg" alt="Green woodland path with dense undergrowth" />
-            <p class="meta-label">Path</p>
-            <h3>Inside the wood</h3>
-            <p>Path and undergrowth.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/img-20240712-132646.jpg" alt="Canvas shelter among trees with smoke from a small fire" />
-            <p class="meta-label">Shelter</p>
-            <h3>On site</h3>
-            <p>Temporary shelter in the woodland.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/img-20231118-145153.jpg" alt="Warm firelight among stacked branches and wood" />
-            <p class="meta-label">Fire</p>
-            <h3>Fire</h3>
-            <p>Small fire on site.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/img-20251004-155053.jpg" alt="Timber structure being built in a woodland clearing" />
-            <p class="meta-label">Build</p>
-            <h3>Work in progress</h3>
-            <p>Timber work in the woodland.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/img-20251009-164852.jpg" alt="Wooden building frame in bright woodland light" />
-            <p class="meta-label">Making</p>
-            <h3>Hut frame</h3>
-            <p>Building a small working base.</p>
-          </article>
-          <article class="gallery-tile">
-            <img src="assets/images/gallery/img-20260116-140137.jpg" alt="Small timber hut beside woodland trees" />
-            <p class="meta-label">Shelter</p>
-            <h3>The woodland hut</h3>
-            <p>Small timber hut on site.</p>
-          </article>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <p>Canny Woods</p>
-        <div class="footer-links">
-          <a href="history.html">About</a>
-          <a href="science.html">Science</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </footer>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Canny Park Wood</title>
+  <meta name="description" content="A photographic record of woodland restoration, wildlife, and the woodland building at Canny Park Wood.">
+  <link rel="stylesheet" href="styles.css?v=site-nav">
+  <script src="script.js?v=site-nav" defer></script>
+</head>
+<body class="gallery-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Canny Park Wood</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="project.html">The Project</a>
+        <a href="events.html">Events</a>
+        <a href="volunteering.html">Volunteering</a>
+        <a href="science.html">Science</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
-
-    <script src="script.js"></script>
-  </body>
+  </header>
+  <main class="shell" id="main">
+    <header class="page-heading gallery-heading">
+      <h1>Gallery</h1>
+    </header>
+    <nav class="jump-links" aria-label="Gallery sections">
+      <a href="#woodland-management">Woodland management</a>
+      <a href="#woodland-life">Woodland life</a>
+      <a href="#woodland-building">Woodland building</a>
+    </nav>
+    <section class="gallery-section" id="woodland-management" aria-labelledby="woodland-management-title">
+      <h2 id="woodland-management-title">Woodland management</h2>
+      <div class="gallery-grid">
+        <a class="picture gallery-feature" href="assets/images/wood/wood-026.webp" data-photo
+           data-caption="Grass rides; opened for birds and bats (including greater horseshoe bats that the owners have observed at dusk), flowers … and people">
+          <img src="assets/images/wood/wood-026.webp" alt="Sunlight on a grassy woodland ride" width="1757" height="846" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-025.webp" data-photo
+           data-caption="Grass rides; opened for birds and bats (including greater horseshoe bats that the owners have observed at dusk), flowers … and people">
+          <img src="assets/images/wood/thumbs/wood-025.webp" alt="Two views of a cleared woodland ride" width="285" height="220" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-027.webp" data-photo
+           data-caption="Grass rides; opened for birds and bats (including greater horseshoe bats that the owners have observed at dusk), flowers … and people">
+          <img src="assets/images/wood/thumbs/wood-027.webp" alt="Three views of activity at a woodland shelter and fire pit" width="355" height="588" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-029.webp" data-photo
+           data-caption="Rides taken over by foxgloves">
+          <img src="assets/images/wood/wood-029.webp" alt="Pink foxgloves lining a woodland ride" width="1205" height="840" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-030.webp" data-photo
+           data-caption="And, of course, vast bluebell displays (the deer don’t eat them)">
+          <img src="assets/images/wood/wood-030.webp" alt="Bluebells carpeting the woodland floor" width="1237" height="925" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-031.webp" data-photo
+           data-caption="Halo clearing of Sitka spruce saplings around a sweet chestnut - obviously stressed, as can be seen from the lower sprouting – this is where our dog Leyla sat for the last 2 days of her life watching Richard work (May 2026)">
+          <img src="assets/images/wood/wood-031.webp" alt="Cleared ground beneath the sweet chestnut" width="1612" height="847" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-032.webp" data-photo
+           data-caption="Clearing along stream courses and around pond to let in light to encourage growth of ground and water plants and associated insects (for both birds and bats; also, further ponds to be constructed to slow down storm run-off from neighbouring farm land)">
+          <img src="assets/images/wood/thumbs/wood-032.webp" alt="Two views of cleared stream banks" width="260" height="351" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-033.webp" data-photo
+           data-caption="Cleared areas around the pond">
+          <img src="assets/images/wood/wood-033.webp" alt="Sunlit trees and vegetation on the pond bank" width="1661" height="835" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-034.webp" data-photo
+           data-caption="Cleared areas around the pond">
+          <img src="assets/images/wood/thumbs/wood-034.webp" alt="Photo record of clearing and pond work" width="242" height="537" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-036.webp" data-photo
+           data-caption="Thinning in plantations, principally removal of Sitka Spruce to allow native species to grow">
+          <img src="assets/images/wood/thumbs/wood-036.webp" alt="A gap opened in a dense conifer plantation" width="348" height="266" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-037.webp" data-photo
+           data-caption="Removal of Western Hemlock saplings and possible eventual harvesting of Western hemlock (around 30 semi-mature trunks exist and two have been felled and used in construction of the woodland building) and replanting with a range of native species, including some open spaces for scrub and grass to support a wider range of habitats">
+          <img src="assets/images/wood/wood-037.webp" alt="A worker thinning trees with a hand tool" width="1865" height="848" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-038.webp" data-photo
+           data-caption="Removal of Western Hemlock saplings and possible eventual harvesting of Western hemlock (around 30 semi-mature trunks exist and two have been felled and used in construction of the woodland building) and replanting with a range of native species, including some open spaces for scrub and grass to support a wider range of habitats">
+          <img src="assets/images/wood/thumbs/wood-038.webp" alt="Photo record of thinning work and woodland regrowth" width="640" height="322" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-040.webp" data-photo
+           data-caption="Removal of Western Hemlock saplings and young trees to expose native tree species (2023)">
+          <img src="assets/images/wood/wood-040.webp" alt="The clearing after hemlock removal in 2023" width="600" height="274" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-041.webp" data-photo
+           data-caption="Same area; regrowth after 3 years">
+          <img src="assets/images/wood/wood-041.webp" alt="Green regrowth in the same clearing three years later" width="1703" height="848" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-042.webp" data-photo
+           data-caption="Thinning and coppicing hazel around planted oak saplings">
+          <img src="assets/images/wood/wood-042.webp" alt="Young trees and coppice growth among planted oaks" width="580" height="261" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-043.webp" data-photo
+           data-caption="‘Leaky dam’ construction in ditches to reduce flood flows and increase water life">
+          <img src="assets/images/wood/wood-043.webp" alt="A leaky dam across a woodland ditch" width="586" height="440" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-044.webp" data-photo
+           data-caption="Stream and ditches feed into the pond which formed when a culvert got blocked and few years ago; planting native pond weeds">
+          <img src="assets/images/wood/wood-044.webp" alt="Water entering the pond between the trees" width="462" height="1007" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-045.webp" data-photo
+           data-caption="Stream and ditches feed into the pond which formed when a culvert got blocked and few years ago; planting native pond weeds">
+          <img src="assets/images/wood/wood-045.webp" alt="New growth around the pond margin" width="455" height="1022" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-046.webp" data-photo
+           data-caption="Stream and ditches feed into the pond which formed when a culvert got blocked and few years ago; planting native pond weeds">
+          <img src="assets/images/wood/wood-046.webp" alt="Green vegetation beside water" width="457" height="927" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-047.webp" data-photo
+           data-caption="Stream and ditches feed into the pond which formed when a culvert got blocked and few years ago; planting native pond weeds">
+          <img src="assets/images/wood/wood-047.webp" alt="Lush plants covering the pond edge" width="1762" height="845" loading="lazy" decoding="async">
+        </a>
+      </div>
+    </section>
+    <section class="gallery-section" id="woodland-life" aria-labelledby="woodland-life-title">
+      <h2 id="woodland-life-title">Woodland life</h2>
+      <div class="gallery-grid">
+        <a class="picture gallery-feature" href="assets/images/wood/wood-053.webp" data-photo
+           data-caption="Bridges across old forestry ditches and cutting through fallen trunks across the paths">
+          <img src="assets/images/wood/wood-053.webp" alt="A path and small bridge crossing the woodland ditch" width="1776" height="851" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-048.webp" data-photo
+           data-caption="Bugs galore">
+          <img src="assets/images/wood/wood-048.webp" alt="A bright green insect resting on a pink edge" width="465" height="568" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-049.webp" data-photo
+           data-caption="Fungal displays spring up around old and new cut trees and saplings (somehow luminous in the winter)">
+          <img src="assets/images/wood/wood-049.webp" alt="Pale fungi growing on the woodland floor" width="458" height="737" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-005.webp" data-photo
+           data-caption="Fungal displays spring up around old and new cut trees and saplings (somehow luminous in the winter)">
+          <img src="assets/images/wood/wood-005.webp" alt="Fungi growing on a tree trunk" width="313" height="481" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-050.webp" data-photo
+           data-caption="Additional dormice boxes (dormice have been filmed at night by the owners around existing box)">
+          <img src="assets/images/wood/wood-050.webp" alt="A wooden dormouse box on a tree trunk" width="400" height="438" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-051.webp" data-photo
+           data-caption="Bat watching (and listening with bat meter) between sun moon times">
+          <img src="assets/images/wood/wood-051.webp" alt="Moonlight behind a silhouette of tree branches" width="432" height="581" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-052.webp" data-photo
+           data-caption="Large number of ash die back trees (possibly100 trees) – except where there is a danger to walkers, most have been left standing or fallen to rot and some felled and processed for construction timbers and firewood; some fallen alder has been split longways and used as walkway foundations in boggy areas, while old fallen trees left to rot; some removal of brambles and bracken (a native woodland plant) and allow future planting of oaks and other native trees and shrubs: There seems to be varying views on whether to remove bramble and plant OR allow the brambles to act as nursery for oaks naturally ‘planted’ by jays (recorded in the woods)">
+          <img src="assets/images/wood/wood-052.webp" alt="Standing trees and fallen timber in the woodland" width="401" height="302" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-023.webp" data-photo
+           data-caption="Buzzards Call outdoor meeting place and ‘pop-up’ kitchen">
+          <img src="assets/images/wood/wood-023.webp" alt="A group seated around a fire beneath a shelter" width="1817" height="852" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-054.webp" data-photo
+           data-caption="Buzzards Call outdoor meeting place and ‘pop-up’ kitchen">
+          <img src="assets/images/wood/wood-054.webp" alt="Rustic seating within the outdoor meeting place" width="1087" height="872" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-055.webp" data-photo
+           data-caption="Buzzards Call outdoor meeting place and ‘pop-up’ kitchen">
+          <img src="assets/images/wood/wood-055.webp" alt="A timber working surface in the covered kitchen" width="1368" height="861" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-056.webp" data-photo
+           data-caption="Richard’s birthday in the woods">
+          <img src="assets/images/wood/wood-056.webp" alt="A birthday gathering under a woodland shelter" width="1715" height="847" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-057.webp" data-photo
+           data-caption="Richard’s birthday in the woods">
+          <img src="assets/images/wood/wood-057.webp" alt="A guest seated in the woodland" width="411" height="911" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-058.webp" data-photo
+           data-caption="Richard’s birthday in the woods">
+          <img src="assets/images/wood/wood-058.webp" alt="Tending a cooking fire during the woodland gathering" width="431" height="992" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-059.webp" data-photo
+           data-caption="Felling a Western Hemlock by hand to be then sawn into structural timber for building work (see more pictures further down)">
+          <img src="assets/images/wood/wood-059.webp" alt="The felled Western hemlock" width="450" height="767" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-060.webp" data-photo
+           data-caption="Felling a Western Hemlock by hand to be then sawn into structural timber for building work (see more pictures further down)">
+          <img src="assets/images/wood/wood-060.webp" alt="The hemlock trunk lying across the forest floor" width="417" height="977" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-061.webp" data-photo
+           data-caption="Professional advice has been sought on how to help the mature oaks under competition with mature beech. Three large beeches have been cut down, one from top to bottom by a tree surgeon using aerial techniques.">
+          <img src="assets/images/wood/wood-061.webp" alt="Mature tree with cut branches" width="178" height="410" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-062.webp" data-photo
+           data-caption="Professional advice has been sought on how to help the mature oaks under competition with mature beech. Three large beeches have been cut down, one from top to bottom by a tree surgeon using aerial techniques.">
+          <img src="assets/images/wood/wood-062.webp" alt="View up through mature branches" width="327" height="388" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-063.webp" data-photo
+           data-caption="Professional advice has been sought on how to help the mature oaks under competition with mature beech. Three large beeches have been cut down, one from top to bottom by a tree surgeon using aerial techniques.">
+          <img src="assets/images/wood/wood-063.webp" alt="A worker beneath the trees during felling" width="450" height="857" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-064.webp" data-photo
+           data-caption="Deep scaring of one oak limb caused by the beech entanglement (it may or may not survive long term)">
+          <img src="assets/images/wood/wood-064.webp" alt="A worker beside the trunk of a mature oak" width="557" height="912" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-065.webp" data-photo
+           data-caption="Deep scaring of one oak limb caused by the beech entanglement (it may or may not survive long term)">
+          <img src="assets/images/wood/wood-065.webp" alt="An oak limb high in the canopy" width="456" height="1011" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-066.webp" data-photo
+           data-caption="Deep scaring of one oak limb caused by the beech entanglement (it may or may not survive long term)">
+          <img src="assets/images/wood/thumbs/wood-066.webp" alt="Photo record of drainage and woodland path repairs" width="640" height="306" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-068.webp" data-photo
+           data-caption="Hollows created in stream bed for animals to drink when the stream occasionally dries … near to the night run of badger, fox, rabbit, hare, and the Roe stag and his family (as recorded on wildlife camera)">
+          <img src="assets/images/wood/wood-068.webp" alt="A shaded stream bed among ferns" width="442" height="916" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-069.webp" data-photo
+           data-caption="A great place for kids">
+          <img src="assets/images/wood/wood-069.webp" alt="A child sitting on a woodland bench" width="447" height="671" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-070.webp" data-photo
+           data-caption="Taking ticks off dogs">
+          <img src="assets/images/wood/wood-070.webp" alt="People checking dogs on a woodland path" width="451" height="527" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-071.webp" data-photo
+           data-caption="Playing a bowl harp under a (Sitka) mother tree">
+          <img src="assets/images/wood/wood-071.webp" alt="A bowl harp being played beside a tree" width="368" height="431" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-004.webp" data-photo
+           data-caption="Places to sit and discuss 3 billion years of evolution …. or just ‘be’">
+          <img src="assets/images/wood/wood-004.webp" alt="A bench beside the stream in a leafy clearing" width="1786" height="838" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-072.webp" data-photo
+           data-caption="Places to sit and discuss 3 billion years of evolution …. or just ‘be’">
+          <img src="assets/images/wood/wood-072.webp" alt="A woodland seat in mottled sunlight" width="1132" height="847" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-073.webp" data-photo
+           data-caption="Places to sit and discuss 3 billion years of evolution …. or just ‘be’">
+          <img src="assets/images/wood/wood-073.webp" alt="A rustic woven seat beside the water" width="1100" height="837" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-074.webp" data-photo
+           data-caption="Life cycles">
+          <img src="assets/images/wood/wood-074.webp" alt="A young bird on the woodland floor" width="1417" height="808" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-075.webp" data-photo
+           data-caption="Winters are beautiful">
+          <img src="assets/images/wood/wood-075.webp" alt="Winter sun filtering through bare branches" width="446" height="978" loading="lazy" decoding="async">
+        </a>
+      </div>
+    </section>
+    <section class="gallery-section" id="woodland-building" aria-labelledby="woodland-building-title">
+      <h2 id="woodland-building-title">Woodland building</h2>
+      <div class="gallery-grid">
+        <a class="picture gallery-feature" href="assets/images/wood/wood-135.webp" data-photo
+           data-caption="The completed woodland building">
+          <img src="assets/images/wood/wood-135.webp" alt="Completed timber woodland building with its covered porch" width="1362" height="852" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-078.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-078.webp" alt="Early site preparation for the building" width="557" height="302" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-080.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-080.webp" alt="Building work around the new structure" width="640" height="326" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-082.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-082.webp" alt="Preparing the building site and base" width="640" height="319" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-084.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-084.webp" alt="Changes to ground and drainage around the building site" width="341" height="640" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-086.webp" data-photo
+           data-caption="Pond to catch runoff from parking area">
+          <img src="assets/images/wood/wood-086.webp" alt="The new pond near the parking area" width="427" height="848" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-087.webp" data-photo
+           data-caption="Pond to catch runoff from parking area">
+          <img src="assets/images/wood/thumbs/wood-087.webp" alt="Timber laid out for a deck beside the pond" width="640" height="347" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-089.webp" data-photo
+           data-caption="Building construction using a combination of recycled oak and pine, our own timber and cladding from local sawmill: Recycled oak framing">
+          <img src="assets/images/wood/wood-089.webp" alt="An exposed frame made from recycled oak" width="602" height="329" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-090.webp" data-photo
+           data-caption="Building construction using a combination of recycled oak and pine, our own timber and cladding from local sawmill: Recycled oak framing">
+          <img src="assets/images/wood/thumbs/wood-090.webp" alt="Recycled framing timber being prepared and assembled" width="332" height="546" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-092.webp" data-photo
+           data-caption="Insect eggs being laid in new cut Hemlock planks">
+          <img src="assets/images/wood/wood-092.webp" alt="Insect eggs on a newly cut plank" width="461" height="803" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-093.webp" data-photo
+           data-caption="Insect eggs being laid in new cut Hemlock planks">
+          <img src="assets/images/wood/thumbs/wood-093.webp" alt="Squaring planks and beams" width="299" height="598" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-095.webp" data-photo
+           data-caption="Insect eggs being laid in new cut Hemlock planks">
+          <img src="assets/images/wood/thumbs/wood-095.webp" alt="Preparing timber and building materials" width="640" height="298" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-097.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-097.webp" alt="Ash rafters and poles for the porch" width="293" height="601" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-099.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-099.webp" alt="Boarding fitted beneath the roof" width="640" height="293" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-101.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-101.webp" alt="The woodland building in early stages" width="369" height="568" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-103.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-103.webp" alt="Roof framing against the sky" width="640" height="319" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-105.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-105.webp" alt="Progress views of timber framing and siding" width="636" height="457" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-107.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-107.webp" alt="The porch and the side of the timber building" width="640" height="291" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-109.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-109.webp" alt="Roof work and the developing frame" width="640" height="308" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-111.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-111.webp" alt="Wall framing and the surrounding woodland" width="640" height="305" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-113.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-113.webp" alt="The two-storey timber frame during construction" width="640" height="424" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-115.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-115.webp" alt="Roof timbers and framing under assembly" width="640" height="281" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-117.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-117.webp" alt="Preparing timber for walls and roof" width="343" height="640" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-119.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-119.webp" alt="Cladding being fitted to the exterior" width="640" height="362" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-123.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-123.webp" alt="Details of the gable and covered porch" width="640" height="324" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-125.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-125.webp" alt="Workers fitting dark roofing sheets" width="640" height="314" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-127.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-127.webp" alt="Door and shutter construction" width="340" height="626" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-129.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-129.webp" alt="Interior floor and stored materials" width="385" height="530" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-131.webp" data-photo>
+          <img src="assets/images/wood/thumbs/wood-131.webp" alt="Fitting the timber doors" width="640" height="282" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-024.webp" data-photo
+           data-caption="Woodcraft, meeting and education areas in building">
+          <img src="assets/images/wood/wood-024.webp" alt="Tools and benches inside the woodcraft workshop" width="460" height="982" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-021.webp" data-photo
+           data-caption="Woodcraft, meeting and education areas in building">
+          <img src="assets/images/wood/wood-021.webp" alt="Timber table and seating beneath an open shelter" width="462" height="876" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-022.webp" data-photo
+           data-caption="Woodcraft, meeting and education areas in building">
+          <img src="assets/images/wood/wood-022.webp" alt="The woodcraft workshop and its equipment" width="447" height="876" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-136.webp" data-photo
+           data-caption="Slinging a hammock, up early to enjoy zig-zag bats followed by the dawn chorus">
+          <img src="assets/images/wood/wood-136.webp" alt="A hammock inside the woodland building" width="732" height="803" loading="lazy" decoding="async">
+        </a>
+        <a class="picture" href="assets/images/wood/wood-137.webp" data-photo
+           data-caption="Solar charging station for batteries for power tools and lights">
+          <img src="assets/images/wood/wood-137.webp" alt="Solar panels beside the woodland building" width="1060" height="832" loading="lazy" decoding="async">
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="index.html">Canny Park Wood</a>
+      <nav aria-label="Footer navigation">
+        <a href="project.html">The Project</a>
+        <a href="volunteering.html">Volunteering</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
 </html>

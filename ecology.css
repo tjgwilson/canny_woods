@@ -1,0 +1,154 @@
+#audio-ecology { scroll-margin-top: 6rem; }
+#audio-ecology .reading { margin-top: 1rem; }
+#surveys { margin-top: 1.7rem; font-variant-numeric: tabular-nums; }
+#surveys :is(button, select, summary) { cursor: pointer; color: var(--green); }
+#surveys button { background: transparent; border: none; padding: 0; }
+#surveys select, .survey-tools [role="group"] {
+  font: inherit;
+  border: 1px solid #9aaa9c;
+  border-radius: .35rem;
+  background: white;
+  max-width: 100%;
+}
+#surveys select { padding: .45rem; min-height: 2.8rem; }
+.survey-tools, .survey-tools label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+}
+.survey-tools { justify-content: space-between; gap: 1rem; }
+.survey-tools [role="group"] { display: flex; }
+#surveys .survey-tools button { padding: .5rem 1.6rem; border-radius: .25rem; }
+#surveys .survey-tools button[aria-pressed=true] { background: var(--green); color: white; }
+#totals { margin: 1rem 0; color: var(--muted); }
+.plots {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  padding: 2rem 0;
+  border-block: 1px solid var(--line);
+}
+.plots p { color: var(--muted); font-size: .92rem; margin: .75rem 0; }
+#species { margin-top: 1rem; }
+#ranking { overflow-y: auto; max-height: 23rem; }
+#surveys #ranking button {
+  display: grid;
+  grid-template-columns: 45% 1fr 3rem;
+  align-items: center;
+  gap: .55rem;
+  width: 100%;
+  text-align: left;
+  font-size: .93rem;
+  padding: .55rem .4rem;
+  line-height: 1.35;
+  min-height: 2.85rem;
+  border-bottom: 1px solid var(--line);
+  outline-offset: -2px;
+}
+#ranking strong { text-align: right; }
+#ranking button:is(:hover,[aria-pressed=true]) { background: var(--tint); }
+#ranking i { height: .8rem; background: #488061; min-width: 2px; }
+#ranking [aria-pressed=true] i { background: #a45524; }
+#hourly { display: flex; height: 16rem; }
+#surveys #hourly button {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  font-size: clamp(.68rem, 1.25vw, .88rem);
+}
+#hourly i { background: var(--green); width: min(70%, 3rem); margin-top: .25rem; }
+#hourly .active i { background: #a45524; }
+#hourly strong { width: 100%; padding-top: .45rem; border-top: 1px solid #9aaa9c; }
+#hour-detail { padding: .65rem; background: var(--tint); }
+#surveys summary { padding-top: 1rem; font-weight: 600; }
+@media (max-width: 850px) {
+  .plots { grid-template-columns: minmax(0, 1fr); }
+  #ranking { max-height: 15rem; }
+}
+@media (max-width: 500px) {
+  #hourly span { writing-mode: vertical-rl; transform: rotate(180deg); }
+  #surveys #hourly button { font-size: .79rem; }
+  #surveys select { font-size: .9rem; }
+}
+.methods, #listening:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem 4rem;
+  margin: 2rem 0;
+}
+.methods, #listening, #season, #evidence {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--line);
+}
+.methods p, #listening p, #season p, #evidence p { margin-top: .9rem; }
+#listening:not([hidden]) { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+#call { margin-top: 1rem; width: 100%; }
+#clip-note, #listening figure, #season .reading, #evidence .reading {
+  font-size: .925rem;
+  color: var(--muted);
+}
+.signal { position: relative; overflow: hidden; background: #0b1d23; }
+.signal img { width: 100%; min-height: 10rem; }
+#playhead, #frequency { position: absolute; }
+#playhead { inset-block: 0; width: 2px; background: #fff; }
+#frequency { top: 25%; left: 0; background: #0b1d23cf; color: white; font-size: .75rem; padding-inline: .3rem; }
+#time-scale { display: flex; justify-content: space-between; }
+#season, #evidence { margin-top: 2rem; }
+#seasonal { margin: 1.3rem 0; }
+#seasonal > div {
+  display: grid;
+  grid-template-columns: 16rem 1fr 4rem 12rem;
+  align-items: center;
+  gap: .7rem;
+  margin-bottom: .75rem;
+  font-size: .94rem;
+}
+#seasonal div div { height: 1rem; background: var(--tint); }
+#seasonal i { display: block; height: 100%; background: #39775b; }
+#seasonal strong, #seasonal small { text-align: right; }
+#seasonal small { color: var(--muted); font-size: .88rem; }
+.key { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: 1.3rem 0; font-size: .88rem; }
+.key span { display: flex; align-items: center; gap: .35rem; }
+.key span::before { content: ''; width: 1rem; height: 1rem; background: var(--level); }
+.strong { --level: #19523f; }
+.probable { --level: #67a58c; }
+.possible { --level: #ebc561; }
+.weak { --level: #efaa89; }
+.none { --level: #e2e6de; }
+.matrix-scroll { overflow-x: auto; }
+#matrix { width: 100%; border-spacing: 3px; font-size: .84rem; }
+#matrix th { text-align: left; font-weight: 500; }
+#matrix th:first-child { position: sticky; left: 0; background: var(--paper); width: 12rem; min-width: 8rem; }
+#matrix thead th:not(:first-child) { text-align: center; font-size: .74rem; line-height: 1.25; width: auto; }
+#matrix th.category { font-weight: 650; padding-top: .8rem; color: var(--green); }
+#matrix .category::first-letter { text-transform: uppercase; }
+#matrix td { padding: 0; min-width: 1.95rem; }
+#surveys #matrix button { display: block; width: 100%; height: 2rem; background: var(--level); outline-offset: -3px; }
+#matrix .current { box-shadow: inset 0 0 0 2px var(--ink), inset 0 0 0 4px white; }
+#cell-detail { background: var(--tint); padding: .7rem; }
+@media (max-width: 850px) {
+  .methods, #listening:not([hidden]) { grid-template-columns: minmax(0,1fr); gap: 1.5rem; }
+  #seasonal > div { grid-template-columns: 1fr auto; gap: .25rem; margin-bottom: 1.1rem; }
+  #seasonal div div { grid-row: 2; }
+  #seasonal small { grid-column: 1; grid-row: 3; text-align: left; }
+  #seasonal span { grid-column: 1 / -1; }
+  #matrix th:first-child { max-width: 9rem; }
+}
+.confidence-filter {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  margin-top: 1.4rem;
+}
+#confidence { flex: 1; max-width: 25rem; min-width: 0; margin: 0; accent-color: var(--green); cursor: pointer; }
+#threshold { font-weight: 650; color: var(--green); }
+#surveys #reset-confidence { text-decoration: underline; text-underline-offset: .2em; padding: .45rem; }
+#confidence-help { font-size: .91rem; color: var(--muted); max-width: 48rem; }
+@media (max-width: 540px) {
+  .confidence-filter { flex-wrap: wrap; gap: .2rem .8rem; }
+  .confidence-filter label { width: 100%; }
+}

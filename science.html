@@ -1,97 +1,148 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Science | Canny Woods</title>
-    <meta
-      name="description"
-      content="Audio ecology at Canny Woods, using AudioMoth devices and machine learning to track birds and bats."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body data-page="science">
-    <div class="page-frame">
-      <header class="site-header">
-        <a class="brand" href="index.html">
-          <span class="brand-mark"></span>
-          <span class="brand-text"><strong>Canny Woods</strong><span>Woodland rewilding project</span></span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-        <nav class="site-nav" id="site-nav">
-          <a href="index.html">Home</a>
-          <a href="project.html">The Project</a>
-          <a href="history.html">About</a>
-          <a href="science.html">Science</a>
-          <a href="events.html">Events</a>
-          <a href="gallery.html">Gallery</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-      </header>
-
-      <main class="site-main">
-        <section
-          class="page-hero"
-          style="--hero-image: url('assets/images/gallery/img-20240507-172448.jpg')"
-        >
-          <div class="page-hero-copy">
-            <p class="eyebrow">Science</p>
-            <h1>Audio ecology.</h1>
-            <p class="lead">
-              We use AudioMoth recorders and machine learning tools to monitor birds and bats across the woodland.
-            </p>
-          </div>
-          <div class="page-hero-panel" aria-label="Woodland floor and trees at Canny Woods"></div>
-        </section>
-
-        <section class="science-grid">
-          <article class="science-card">
-            <p class="eyebrow">Recorders</p>
-            <h3>AudioMoth devices</h3>
-            <p>
-              Small recorders are placed around the woodland to collect sound over set periods.
-            </p>
-          </article>
-          <article class="science-card">
-            <p class="eyebrow">Analysis</p>
-            <h3>Machine learning</h3>
-            <p>
-              ML tools help sort the recordings and identify likely bird calls and bat activity.
-            </p>
-          </article>
-          <article class="science-card">
-            <p class="eyebrow">Birds</p>
-            <h3>Bird activity</h3>
-            <p>
-              Bird records help show which areas are being used and how that changes through the year.
-            </p>
-          </article>
-          <article class="science-card">
-            <p class="eyebrow">Bats</p>
-            <h3>Bat activity</h3>
-            <p>
-              Bat recordings give another view of habitat use, especially around edges, paths, and clearings.
-            </p>
-          </article>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <p>Canny Woods</p>
-        <div class="footer-links">
-          <a href="history.html">About</a>
-          <a href="events.html">Events</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </footer>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Science | Canny Park Wood</title>
+  <meta name="description" content="Recording flora and fauna and monitoring ecological change at Canny Park Wood.">
+  <link rel="stylesheet" href="styles.css?v=site-nav">
+  <script src="script.js?v=site-nav" defer></script>
+  <link rel="stylesheet" href="ecology.css">
+  <script src="assets/ecology-data.js" defer></script>
+  <script src="ecology.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Canny Park Wood</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="project.html">The Project</a>
+        <a href="events.html">Events</a>
+        <a href="volunteering.html">Volunteering</a>
+        <a href="science.html" aria-current="page">Science</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
-
-    <script src="script.js"></script>
-  </body>
+  </header>
+  <main class="shell" id="main">
+    <header class="page-heading with-image">
+      <div class="heading-copy">
+        <h1>Science</h1>
+        <p class="page-intro">Which species use Canny Park Wood, and how does their activity change through the year? We are building a record of the wood’s plants and animals so that we can follow these changes over time.</p>
+      </div>
+      <img class="heading-portrait" src="assets/images/wood/wood-050.webp" alt="A wooden dormouse box on a tree trunk" width="400" height="438" fetchpriority="high">
+    </header>
+    <section id="audio-ecology" aria-labelledby="sound-title">
+      <h2 id="sound-title">Acoustic monitoring at Canny Park Wood</h2>
+      <div class="reading">
+        <p>We have begun using sound recordings to monitor birds and bats at Canny Park Wood. Our first surveys have already detected a broad range of species, from robins and common pipistrelles to scarcer birds such as firecrests and hawfinches.</p>
+        <p>We plan to continue recording throughout the year. Alongside these surveys, we will test how well the recorders pick up different calls and check the automated identifications against the original recordings. This will help us refine our analysis as we build a longer record of activity in the wood.</p>
+      </div>
+      <div class="methods">
+        <div>
+          <h3>Listening through the day and night</h3>
+          <p>Much of this activity would be difficult to follow on occasional visits. We use two AudioMoths, small programmable recorders that we can leave in the wood to record at intervals over several days.</p>
+          <p>One records birdsong and calls at a sampling rate of 48 kHz. Bats navigate and locate prey using calls that are largely beyond the range of human hearing. We set the second recorder to 384 kHz to capture the detail of these calls.</p>
+        </div>
+        <div>
+          <h3>Identifying the calls</h3>
+          <p>To analyse the recordings, I built a Python pipeline that catalogues each file and runs it through BirdNET for birds or BatDetect2 for bats. For each detection, the software records the species, the time of the call and a confidence score.</p>
+          <p>The pipeline then groups calls into events and extracts short recordings for review. A robin singing for several minutes can produce dozens of detections. Grouping them gives us a more useful measure of how often we hear the species, although the same bird may sing again later.</p>
+        </div>
+      </div>
+      <h3>Exploring the recordings</h3>
+      <p class="reading">Select a species to hear its highest-scoring recording and see when we detected it most often. The identifications are automated and await review. A higher confidence score suggests a more likely identification, though a score of 0.90 does not imply a 90% probability of being correct.</p>
+      <noscript>Enable JavaScript to explore the recording surveys.</noscript>
+      <div id="surveys" hidden>
+        <div class="survey-tools">
+          <div role="group" aria-label="Recording type">
+            <button type="button" data-group="birds" aria-pressed="true">Birds</button>
+            <button type="button" data-group="bats" aria-pressed="false">Bats</button>
+          </div>
+          <label>Survey <select id="period"></select></label>
+        </div>
+        <div class="confidence-filter">
+          <label for="confidence">Minimum confidence</label>
+          <input id="confidence" type="range" min="0.25" max="1" step="0.01" value="0.25" aria-describedby="confidence-help">
+          <output id="threshold" for="confidence">0.25</output>
+          <button type="button" id="reset-confidence">Reset</button>
+        </div>
+        <p id="confidence-help">Raise the threshold to show only events with at least one call scoring at or above the selected value. The charts update together. Recording hours stay the same.</p>
+        <p id="totals" aria-live="polite"></p>
+        <div class="plots">
+          <section>
+            <h3>Events by species</h3>
+            <p>Each bar shows the number of calling events we recorded for one species.</p>
+            <div id="ranking"></div>
+          </section>
+          <section>
+            <h3>Activity by hour</h3>
+            <label><select id="species" aria-label="Species for hourly activity"></select></label>
+            <p id="selection-note" hidden>No events for this species meet the current filters.</p>
+            <p>Events per recorded hour · UTC</p>
+            <div id="hourly"></div>
+            <p id="hour-detail" aria-live="polite"></p>
+          </section>
+        </div>
+        <section id="listening" hidden>
+          <div>
+            <h3 id="clip-name"></h3>
+            <p id="clip-score"></p>
+            <audio id="call" controls preload="metadata"></audio>
+            <p id="clip-note"></p>
+          </div>
+          <figure>
+            <div class="signal">
+              <img id="waterfall" width="1280" height="480" alt="">
+              <span id="playhead"></span>
+              <span id="frequency"></span>
+            </div>
+            <figcaption id="time-scale"></figcaption>
+            <p>The waveform above shows how the sound varies in amplitude. The spectrogram below shows how its frequencies change over time. Brighter colours indicate stronger sound. Both plots follow the original recording speed.</p>
+          </figure>
+        </section>
+        <section id="season">
+          <h3>Seasonal comparison</h3>
+          <p id="season-label"></p>
+          <div id="seasonal"></div>
+          <p class="reading">We compare surveys by dividing the number of events by the hours recorded. This accounts for differences in survey length. The location of each recorder and the times it was active also affect which calls we pick up. As we repeat the surveys, we can look for changes that recur at the same time each year.</p>
+        </section>
+        <section id="evidence">
+          <h3 id="evidence-title"></h3>
+          <p id="comparison"></p>
+          <div class="key">
+            <span class="strong">Strong</span><span class="probable">Probable</span>
+            <span class="possible">Possible</span><span class="weak">Weak</span>
+            <span class="none">No matching event</span>
+          </div>
+          <div class="matrix-scroll" tabindex="0" role="region" aria-label="Daily evidence by species">
+            <table id="matrix" aria-labelledby="evidence-title"></table>
+          </div>
+          <p id="cell-detail" aria-live="polite"></p>
+          <p class="reading">Select a square to see how much evidence we recorded for that species on that date. The uncertainty score combines evidence from events that meet the threshold on that day or night. Here, a lower score means stronger support. If the detector repeatedly mistakes one species for another, the uncertainty score can still be low. Listening to the recording and examining the spectrogram can help resolve these cases.</p>
+        </section>
+        <details>
+          <summary>How events and uncertainty are calculated</summary>
+          <p class="reading">The initial analysis includes detections with a confidence score of 0.25 or higher. At each recorder location, we group successive detections of the same species into one event whenever the gap between them is 30 seconds or less.</p>
+          <p class="reading">The slider filters these events by their highest confidence score and preserves the original event boundaries. For the hourly chart, we count the events that began in each hour of the day and divide by the total time recorded during that hour. We omit hours with no recordings. A short recording with several calls can produce a high hourly rate.</p>
+          <p class="reading">For each event, we take the highest confidence score and subtract it from one. We multiply these values together for each species over a calendar day for birds or from noon to noon for bats. The result is the uncertainty score. For example, two events scoring 0.8 and 0.6 give an uncertainty score of 0.2 × 0.4 = 0.08.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="index.html">Canny Park Wood</a>
+      <nav aria-label="Footer navigation">
+        <a href="project.html">The Project</a>
+        <a href="volunteering.html">Volunteering</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
 </html>

@@ -1,84 +1,79 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact | Canny Woods</title>
-    <meta
-      name="description"
-      content="Contact Canny Woods about the woodland rewilding project."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body data-page="contact">
-    <div class="page-frame">
-      <header class="site-header">
-        <a class="brand" href="index.html">
-          <span class="brand-mark"></span>
-          <span class="brand-text"><strong>Canny Woods</strong><span>Woodland rewilding project</span></span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-        <nav class="site-nav" id="site-nav">
-          <a href="index.html">Home</a>
-          <a href="project.html">The Project</a>
-          <a href="history.html">About</a>
-          <a href="science.html">Science</a>
-          <a href="events.html">Events</a>
-          <a href="gallery.html">Gallery</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-      </header>
-
-      <main class="site-main">
-        <section
-          class="page-hero"
-          style="--hero-image: url('assets/images/gallery/img-20260116-140137.jpg')"
-        >
-          <div class="page-hero-copy">
-            <p class="eyebrow">Contact</p>
-            <h1>Contact us.</h1>
-            <p class="lead">
-              Contact details will be added here.
-            </p>
-          </div>
-          <div class="page-hero-panel" aria-label="Small timber hut at Canny Woods"></div>
-        </section>
-
-        <section class="contact-grid">
-          <article class="contact-card">
-            <p class="eyebrow">Email</p>
-            <h2>To be added</h2>
-            <p>
-              Add the preferred email address or contact form details here.
-            </p>
-          </article>
-          <article class="contact-card">
-            <p class="eyebrow">Enquiries</p>
-            <ul class="list-clean">
-              <li>Project questions</li>
-              <li>Visits or volunteering</li>
-              <li>Audio ecology or monitoring</li>
-            </ul>
-          </article>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <p>Canny Woods</p>
-        <div class="footer-links">
-          <a href="project.html">Project</a>
-          <a href="events.html">Events</a>
-          <a href="gallery.html">Gallery</a>
-        </div>
-      </footer>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Canny Park Wood</title>
+  <meta name="description" content="Contact Canny Park Wood about volunteering, visits, ecology or tracking.">
+  <link rel="stylesheet" href="styles.css?v=enquiry">
+  <script src="script.js?v=enquiry" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Canny Park Wood</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="project.html">The Project</a>
+        <a href="events.html">Events</a>
+        <a href="volunteering.html">Volunteering</a>
+        <a href="science.html">Science</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
     </div>
-
-    <script src="script.js"></script>
-  </body>
+  </header>
+  <main class="shell" id="main">
+    <header class="page-heading with-image">
+      <div class="heading-copy">
+        <h1>Contact</h1>
+      </div>
+      <img src="assets/images/wood/wood-135.webp" alt="Completed timber woodland building with its covered porch" width="1362" height="852" fetchpriority="high">
+    </header>
+    <div class="reading">
+      <p class="page-intro">Enquiries about volunteering, visits, ecology and tracking are welcome.</p>
+      <p>Please enquire before visiting. We share directions privately when a visit is confirmed.</p>
+      <p>Email <a id="enquiry-email" href="mailto:garratt.thomas.two@gmail.com">garratt.thomas.two@gmail.com</a>.</p>
+      <section class="article-section" id="enquiry" aria-labelledby="enquiry-title">
+        <h2 id="enquiry-title">Enquiry form</h2>
+        <form class="enquiry-form" aria-labelledby="enquiry-title" aria-describedby="enquiry-instructions" hidden>
+          <p id="enquiry-instructions">This form opens a draft in your email app for you to review and send.</p>
+          <div class="enquiry-field">
+            <label for="enquiry-name">Name</label>
+            <input id="enquiry-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="enquiry-field">
+            <label for="enquiry-topic">Enquiry type</label>
+            <select id="enquiry-topic" name="topic">
+              <option value="general">General enquiry</option>
+              <option value="events">Events</option>
+              <option value="volunteering">Volunteering</option>
+              <option value="visits">Visits</option>
+              <option value="ecology">Ecology and tracking</option>
+            </select>
+          </div>
+          <div class="enquiry-field">
+            <label for="enquiry-message">Message</label>
+            <textarea id="enquiry-message" name="message" rows="6" required></textarea>
+          </div>
+          <button class="button" type="submit">Open email draft</button>
+          <p class="enquiry-status" role="status"></p>
+        </form>
+        <noscript><p>Please use the email address above to send your enquiry.</p></noscript>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="index.html">Canny Park Wood</a>
+      <nav aria-label="Footer navigation">
+        <a href="project.html">The Project</a>
+        <a href="volunteering.html">Volunteering</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
 </html>

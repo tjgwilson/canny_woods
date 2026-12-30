@@ -1,112 +1,101 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Canny Woods | Rewilding Woodland Project</title>
-    <meta
-      name="description"
-      content="Canny Woods is a woodland rewilding project focused on removing invasive species, restoring habitat, and encouraging biodiversity."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body data-page="home">
-    <div class="page-frame">
-      <header class="site-header">
-        <a class="brand" href="index.html">
-          <span class="brand-mark"></span>
-          <span class="brand-text">
-            <strong>Canny Woods</strong>
-            <span>Woodland rewilding project</span>
-          </span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-          Menu
-        </button>
-        <nav class="site-nav" id="site-nav">
-          <a href="index.html">Home</a>
-          <a href="project.html">The Project</a>
-          <a href="history.html">About</a>
-          <a href="science.html">Science</a>
-          <a href="events.html">Events</a>
-          <a href="gallery.html">Gallery</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-      </header>
-
-      <main class="site-main">
-        <section class="hero-banner">
-          <div
-            class="hero-panel"
-            style="--hero-image: url('assets/images/banner/home-hero.jpg')"
-          ></div>
-          <div class="hero-copy">
-            <p class="eyebrow">Woodland rewilding project</p>
-            <h1>Canny Woods</h1>
-            <p class="lead">
-              We are restoring a woodland by removing invasive species, improving habitat, and encouraging
-              more wildlife to return.
-            </p>
-            <div class="button-row">
-              <a class="button button-primary" href="project.html">The project</a>
-              <a class="button button-secondary" href="gallery.html">Gallery</a>
-            </div>
-          </div>
-        </section>
-
-        <section class="section-grid">
-          <article class="feature-card">
-            <p class="eyebrow">Project</p>
-            <h2>Restoring the woodland</h2>
-            <a class="text-link" href="project.html">View page</a>
-          </article>
-          <article class="feature-card">
-            <p class="eyebrow">About</p>
-            <h2>About the site</h2>
-            <a class="text-link" href="history.html">View page</a>
-          </article>
-          <article class="feature-card">
-            <p class="eyebrow">Science</p>
-            <h2>Audio ecology</h2>
-            <a class="text-link" href="science.html">View page</a>
-          </article>
-        </section>
-
-        <section
-          class="image-band"
-          style="--hero-image: url('assets/images/banner/home-secondary.jpg')"
-        >
-          <div class="image-band-caption">
-            <p class="eyebrow">Photos and updates</p>
-            <h2>A record of the work.</h2>
-            <p class="lead">
-              The gallery shows the woodland, the access work, and the changes happening on site.
-            </p>
-            <div class="button-row">
-              <a class="button button-secondary" href="gallery.html">View gallery</a>
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <p>Canny Woods</p>
-        <div class="footer-links">
-          <a href="project.html">Project</a>
-          <a href="history.html">About</a>
-          <a href="science.html">Science</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </footer>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canny Park Wood</title>
+  <meta name="description" content="Woodland restoration, conservation and volunteering at Canny Park Wood in Devon.">
+  <link rel="stylesheet" href="styles.css?v=site-nav">
+  <script src="script.js?v=site-nav" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Canny Park Wood</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="project.html">The Project</a>
+        <a href="events.html">Events</a>
+        <a href="volunteering.html">Volunteering</a>
+        <a href="science.html">Science</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
-
-    <script src="script.js"></script>
-  </body>
+  </header>
+  <main class="shell" id="main">
+    <section class="home-hero" aria-labelledby="home-title">
+      <img src="assets/images/wood/wood-030.webp" alt="Bluebells carpeting the woodland floor" width="1237" height="925" fetchpriority="high" srcset="assets/images/wood/bluebells-small.webp 800w, assets/images/wood/wood-030.webp 1237w" sizes="(max-width: 1180px) 100vw, 1180px">
+      <div class="home-hero-copy">
+        <h1 id="home-title">Canny Park Wood</h1>
+        <p>Ancient woodland and temperate rainforest in Devon.</p>
+        <a class="button on-image" href="project.html">About the project</a>
+      </div>
+    </section>
+    <section class="home-intro">
+      <h2>Woodland restoration</h2>
+      <p>We use wilding, rewilding and regenerative forestry to restore habitat and support native species.</p>
+    </section>
+    <section class="explore" aria-labelledby="explore-title">
+      <h2 id="explore-title">Project and activities</h2>
+      <div class="explore-grid">
+        <a class="explore-card" href="project.html">
+          <img src="assets/images/wood/wood-002.webp" alt="" width="601" height="395" loading="lazy" decoding="async">
+          <div class="card-copy">
+            <h3>The Project</h3>
+            <p>Our habitats and approach to woodland management.</p>
+          </div>
+        </a>
+        <a class="explore-card" href="gallery.html">
+          <img src="assets/images/wood/wood-135.webp" alt="" width="1362" height="852" loading="lazy" decoding="async">
+          <div class="card-copy">
+            <h3>Gallery</h3>
+            <p>Photographs of the woodland, wildlife and restoration work.</p>
+          </div>
+        </a>
+        <a class="explore-card" href="events.html">
+          <img src="assets/images/wood/wood-023.webp" alt="" width="1817" height="852" loading="lazy" decoding="async">
+          <div class="card-copy">
+            <h3>Events</h3>
+            <p>Open days, woodcraft and guided tracking.</p>
+          </div>
+        </a>
+        <a class="explore-card" href="volunteering.html">
+          <img src="assets/images/wood/wood-007.webp" alt="" width="256" height="383" loading="lazy" decoding="async">
+          <div class="card-copy">
+            <h3>Volunteering</h3>
+            <p>Take part in practical woodland management.</p>
+          </div>
+        </a>
+        <a class="explore-card" href="science.html">
+          <img src="assets/images/wood/wood-050.webp" alt="" width="400" height="438" loading="lazy" decoding="async">
+          <div class="card-copy">
+            <h3>Science</h3>
+            <p>Recording wildlife and monitoring ecological change.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="home-contact">
+      <div>
+        <h2>Enquiries</h2>
+        <p>Volunteering, visits, ecology and tracking.</p>
+      </div>
+      <a class="button" href="contact.html">Contact</a>
+      <img src="assets/images/wood/wood-001.webp" alt="View into the woods from a timber shelter" width="238" height="325" loading="lazy" decoding="async">
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="index.html">Canny Park Wood</a>
+      <nav aria-label="Footer navigation">
+        <a href="project.html">The Project</a>
+        <a href="volunteering.html">Volunteering</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
 </html>
-
